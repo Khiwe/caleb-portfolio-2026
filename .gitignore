@@ -1,0 +1,10 @@
+.DS_Store
+.wrangler/
+*.log
+deploy.command
+
+# Added by GitHub Uploader Agent
+__MACOSX/
+.Rproj.user
+.Rhistory
+.RData

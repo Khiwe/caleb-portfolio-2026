@@ -1,0 +1,21 @@
+{
+  "id": "./index.html",
+  "name": "Caleb Manikam — Portfolio 2026",
+  "short_name": "Caleb Portfolio",
+  "description": "Portfolio 2026 — Weddings, Portraits, Urban Streetstyle & Monochrome Photography by Caleb Manikam (@the_cable_guyyy).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F6",
+  "theme_color": "#1C1B1A",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Photographer Statement", "url": "./index.html#statement" },
+    { "name": "Selected Collections", "url": "./index.html#works" },
+    { "name": "Monochrome & Archive", "url": "./index.html#archive" },
+    { "name": "Picture Studio Admin", "url": "./index.html#admin" }
+  ]
+}
